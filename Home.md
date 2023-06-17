@@ -60,39 +60,39 @@ Write entries for characters, places, and much more.
 
 ***
 
-#### **🪶 [Story Settings](Story Settings)**
+#### **🪶 [Story Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Story-Settings)**
 
 Choose models, modules, write injections, and more.
 
-#### **🔬 [Advanced Settings](Advanced Settings)**
+#### **🔬 [Advanced Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Advanced-Settings)**
 
 Phrase biasing, stop sequences, token bans, and more.
 
-#### **🎚️ [Generation Settings](Generation Settings)**
+#### **🎚️ [Generation Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Generation-Settings)**
 
 Temperature, Sampling and penalties.
 
 ***
 
-#### **🤝[Sharing](Sharing "wikilink")**
+#### **🤝[Scenarios](Sharing)**
 
-Share scenarios, lorebooks, screenshots, and more.
+Share scenarios to let your users customize their experience.
 
 ***
 
-#### **🧰 [Account Settings](Account_Settings "wikilink")**
+#### **🧰 [Account Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Account-settings)**
 
 All the settings that can be accessed from the Account Settings menu.
 
 ***
 
-#### **🔧 [Tools](Tools "wikilink")**
+#### **🔧 [Tools](Tools)**
 
 Advanced tools to expand your NovelAI experience: Module Trainer, Tokenizer, Probability viewer.
 
 ***
 
-## **✒️ [Writing Help](Writing_Help "wikilink")**
+## **✒️ [Writing Help](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Writing-Help)**
 
 Refine your basic English skills and learn ways to "talk" to the AI more effectively.
 
@@ -100,13 +100,13 @@ Refine your basic English skills and learn ways to "talk" to the AI more effecti
 - **Grammar and its influence**
 - **Directing the AI**
 
-## **🕵️‍♂️[Privacy and Security](Privacy_and_Security "wikilink")**
+## **🕵️‍♂️[Privacy and Security](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Privacy-and-Security)**
 
 Information about the processes employed by NovelAI to protect your data.
 
 ***
 
-## **🎨[Theming](Theming "wikilink")**
+## **🎨[Theming](Theming)**
 
 Customize NovelAI's appearance.
 
