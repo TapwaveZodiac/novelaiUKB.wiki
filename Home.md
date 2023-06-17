@@ -80,7 +80,7 @@ Share scenarios to let your users customize their experience.
 
 ***
 
-#### **🧰 [Account Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Account-settings)**
+#### **🧰 [User Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/User-settings)**
 
 All the settings that can be accessed from the Account Settings menu.
 
