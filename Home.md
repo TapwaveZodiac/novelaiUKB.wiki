@@ -28,47 +28,47 @@ This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 
 ***
 
-# ❓ Detailed Help
+# ❓Detailed Help
 
-### **⌨️ [Shortcuts and Hotkeys](Shortcuts_and_Hotkeys)**
+### **⌨️[Shortcuts and Hotkeys](Shortcuts_and_Hotkeys)**
 
 Interact with NovelAI more effectively.
 
 ***
 
-### **⚙️ NovelAI Features**
+### **⚙️NovelAI Features**
 
 Expand your knowledge of AI concepts and elements of NovelAI.
 
-#### **🧠 [GPT](GPT)**
+#### **🧠[GPT](GPT)**
 
 Primer on what a GPT model is.
 
-#### **📚 [Stories](Stories)**
+#### **📚[Stories](Stories)**
 
 Features of the story library.
 
 ***
 
-#### **📃 [Context](Context)**
+#### **📃[Context](Context)**
 
 How text is managed and read by NovelAI and its models.
 
-#### **📖 [Lorebook](Lorebook)**
+#### **📖[Lorebook](Lorebook)**
 
 Write entries for characters, places, and much more.
 
 ***
 
-#### **🪶 [Story Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Story-Settings)**
+#### **🪶[Story Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Story-Settings)**
 
 Choose models, modules, write injections, and more.
 
-#### **🔬 [Advanced Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Advanced-Settings)**
+#### **🔬[Advanced Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Advanced-Settings)**
 
 Phrase biasing, stop sequences, token bans, and more.
 
-#### **🎚️ [Generation Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Generation-Settings)**
+#### **🎚️[Generation Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Generation-Settings)**
 
 Temperature, Sampling and penalties.
 
@@ -80,19 +80,19 @@ Share scenarios to let your users customize their experience.
 
 ***
 
-#### **🧰 [User Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/User-settings)**
+#### **🧰[User Settings](https://github.com/TapwaveZodiac/novelaiUKB/wiki/User-settings)**
 
 All the settings that can be accessed from the Account Settings menu.
 
 ***
 
-#### **🔧 [Tools](Tools)**
+#### **🔧[Tools](Tools)**
 
 Advanced tools to expand your NovelAI experience: Module Trainer, Tokenizer, Probability viewer.
 
 ***
 
-## **✒️ [Writing Help](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Writing-Help)**
+## **✒️[Writing Help](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Writing-Help)**
 
 Refine your basic English skills and learn ways to "talk" to the AI more effectively.
 
@@ -124,36 +124,36 @@ NovelAI before reading them.**
 
 ## AI Writing
 
-### **👨‍🏫 [Expert AI Tips](Expert_AI_Tips "wikilink")**
+### **👨‍🏫[Expert AI Tips](Expert_AI_Tips "wikilink")**
 
-### **✒️ [Narrative Example Tutorial](Narrative_Example_Tutorial "wikilink")** (Outdated)
+### **✒️[Narrative Example Tutorial](Narrative_Example_Tutorial "wikilink")** (Outdated)
 
-### **🖊️ [Directing the Narrative](Directing_the_Narrative "wikilink")**
+### **🖊️[Directing the Narrative](Directing_the_Narrative "wikilink")**
 
-### **💻 [Lorebook Generation Tutorial](Lorebook_Generation_Tutorial "wikilink")**
+### **💻[Lorebook Generation Tutorial](Lorebook_Generation_Tutorial "wikilink")**
 
-### **📏 [Phrase Bias Tutorial](Phrase_Bias_Tutorial "wikilink")**
+### **📏[Phrase Bias Tutorial](Phrase_Bias_Tutorial "wikilink")**
 
-### **🤖 [Using Regex](Using_Regex "wikilink")**
+### **🤖[Using Regex](Using_Regex "wikilink")**
 
-### **😺 [Pume\'s Memory Guide](https://rentry.org/memory-guide) and [Lorebook Guide](https://rentry.org/lorebook-guide)** 
+### **😺[Pume\'s Memory Guide](https://rentry.org/memory-guide) and [Lorebook Guide](https://rentry.org/lorebook-guide)** 
 
 ### **👩‍✈️[Directing AI Generation](Directing_AI_Generation "wikilink")** (Outdated)
 
 ***
 
-## **🖼️ [Image Generation](Image_Generation "wikilink")**
+## **🖼️[Image Generation](Image_Generation "wikilink")**
 ### **🍸[Prompt Mixing Guide](Prompt_Mixing_Guide)**
 
 ### **🗄️[Database of Interesting Image Generation Finds](Database_of_Interesting_Image_Generation_Finds)**
 
-### **🎞️ [Carlyone\'s Aesthetics Gallery](https://zele.st/NovelAI/)**
+### **🎞️[Carlyone\'s Aesthetics Gallery](https://zele.st/NovelAI/)**
 
 ***
 
 ## Content Creation
 
-### **📚 [Datasetting for AI Modules](Datasetting_for_AI_Modules)**
+### **📚[Datasetting for AI Modules](Datasetting_for_AI_Modules)**
 
 ### **👩‍🎨[Making Custom Themes](Making_Custom_Themes)**
 
