@@ -9,7 +9,7 @@ While some content is reviewed by developers, this is NOT an official resource.
 
 This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 
--   [Main Concepts in *NovelAI*](Quickstart#Main Concepts in NovelAI)
+-   [Main Concepts in NovelAI](Quickstart#Main Concepts in NovelAI)
 -   [AI Writing Essentials](Quickstart#AI Writing Essentials)
 -   [Data and Privacy](Quickstart#Data and Privacy)
 -   [Customization](Quickstart#Customization)
