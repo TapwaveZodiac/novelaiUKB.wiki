@@ -28,18 +28,18 @@ This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 -   📰[Official Medium Blog](https://novelai.medium.com/)
 -   💲[Official Patreon](https://patreon.com/novelai)
 
--   **📱 [Installing NovelAI on Mobile](Installing NovelAI on Mobile)**
+-   **📱 [Installing NovelAI on Mobile](Installing_NovelAI_on_Mobile)**
 -   **👩🏿‍🔬 [TravellingRobot\'s Research Wiki](https://github.com/TravellingRobot/NAI_Community_Research/wiki)**
 
 ***
 
 # ❓ Detailed Help
 
-### **⌨️ [Shortcuts and Hotkeys](Shortcuts and Hotkeys)**
+### **⌨️ [Shortcuts and Hotkeys](Shortcuts_and_Hotkeys)**
 
 Interact with NovelAI more effectively.
 
-- [Interacting with the Tabs](Shortcuts and Hotkeys#Interacting with the Tabs)
+- [Interacting with the Tabs](Shortcuts_and_Hotkeys#Interacting_with_the_Tabs)
 - [Generating](Shortcuts and Hotkeys#Generating)
 - [Moving the Cursor](Shortcuts and Hotkeys#Moving the Cursor)
 - [Editing](Shortcuts and Hotkeys#Editing)
