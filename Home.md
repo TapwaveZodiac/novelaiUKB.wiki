@@ -9,10 +9,10 @@ While some content is reviewed by developers, this is NOT an official resource.
 
 This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 
--   [Main Concepts in *NovelAI*](Overview#Main_Concepts_in_NovelAI "wikilink")
--   [AI Writing Essentials](Overview#AI_Writing_Essentials "wikilink")
--   [Data and Privacy](Overview#Data_and_Privacy "wikilink")
--   [Customization](Overview#Customization "wikilink")
+-   [Main Concepts in *NovelAI*](Quickstart#Main_Concepts_in_NovelAI "wikilink")
+-   [AI Writing Essentials](Quickstart#AI_Writing_Essentials "wikilink")
+-   [Data and Privacy](Quickstart#Data_and_Privacy "wikilink")
+-   [Customization](Quickstart#Customization "wikilink")
 
 ### **[Glossary](Glossary "wikilink")**
 
