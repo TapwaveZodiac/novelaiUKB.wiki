@@ -90,6 +90,8 @@ All the settings that can be accessed from the Account Settings menu.
 
 Advanced tools to expand your NovelAI experience: Module Trainer, Tokenizer, Probability viewer.
 
+***
+
 ## **✒️ [Writing Help](Writing_Help "wikilink")**
 
 Refine your basic English skills and learn ways to "talk" to the AI more effectively.
