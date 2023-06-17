@@ -14,7 +14,7 @@ Let us vulgarize this a little. This will be an oversimplification of sorts, if 
 - [**Transformer**](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) means that the AI processes the entire input text at once, and lends different weight to different content, instead of reading things one word at a time. This allows for faster and more efficient training for
 language models.
 
-**
+***
 
 ### What does this imply?
 
