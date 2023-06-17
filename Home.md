@@ -54,21 +54,21 @@ Features of the story library.
 
 How text is managed and read by NovelAI and its models.
 
-#### **📖 [Lorebook](Lorebook "wikilink")**
+#### **📖 [Lorebook](Lorebook)**
 
 Write entries for characters, places, and much more.
 
 ***
 
-#### **🪶 [Story Settings](Story_Settings "wikilink")**
+#### **🪶 [Story Settings](Story Settings)**
 
 Choose models, modules, write injections, and more.
 
-#### **🔬 [Advanced Settings](Advanced_Settings "wikilink")**
+#### **🔬 [Advanced Settings](Advanced Settings)**
 
 Phrase biasing, stop sequences, token bans, and more.
 
-#### **🎚️ [Generation Settings](Generation_Settings "wikilink")**
+#### **🎚️ [Generation Settings](Generation Settings)**
 
 Temperature, Sampling and penalties.
 
