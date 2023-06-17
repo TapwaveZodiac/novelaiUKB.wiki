@@ -61,8 +61,6 @@ The **Author's Note** or **A/N** is identical in format and use to Memory, but i
 
 Keep in mind that Author's Note influence is **extremely strong**. It is **strongly recommended** to leave it empty unless you are using it for a specific purpose, after which it should be cleared. Leaving elements in the Author's Note can degrade generation quality.
 
-![image](https://github.com/TapwaveZodiac/novelaiUKB/assets/35267604/7dac310b-8182-4251-afc6-6c7cce9bf759)
-
 ### Lorebook
 
 Further described in the dedicated [Lorebook](Lorebook) page.
