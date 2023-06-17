@@ -9,12 +9,12 @@ While some content is reviewed by developers, this is NOT an official resource.
 
 This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 
--   [Main Concepts in *NovelAI*](Quickstart#Main_Concepts_in_NovelAI "wikilink")
--   [AI Writing Essentials](Quickstart#AI_Writing_Essentials "wikilink")
--   [Data and Privacy](Quickstart#Data_and_Privacy "wikilink")
--   [Customization](Quickstart#Customization "wikilink")
+-   [Main Concepts in *NovelAI*](Quickstart#Main Concepts in NovelAI)
+-   [AI Writing Essentials](Quickstart#AI Writing Essentials)
+-   [Data and Privacy](Quickstart#Data and Privacy)
+-   [Customization](Quickstart#Customization)
 
-### **[Glossary](Glossary "wikilink")**
+### **[Glossary](Glossary)**
 
 ## 🔗Useful Links & Resources
 
@@ -28,22 +28,22 @@ This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 -   📰[Official Medium Blog](https://novelai.medium.com/)
 -   💲[Official Patreon](https://patreon.com/novelai)
 
--   **📱 [Installing NovelAI on Mobile](Installing_NovelAI_on_Mobile "wikilink")**
+-   **📱 [Installing NovelAI on Mobile](Installing NovelAI on Mobile)**
 -   **👩🏿‍🔬 [TravellingRobot\'s Research Wiki](https://github.com/TravellingRobot/NAI_Community_Research/wiki)**
 
 ***
 
 # ❓ Detailed Help
 
-### **⌨️ [Shortcuts and Hotkeys](Shortcuts_and_Hotkeys "wikilink")**
+### **⌨️ [Shortcuts and Hotkeys](Shortcuts and Hotkeys "wikilink")**
 
 Interact with NovelAI more effectively.
 
-- [Interacting with the Tabs](Shortcuts_and_Hotkeys#Interacting_with_the_Tabs "wikilink")
-- [Generating](Shortcuts_and_Hotkeys#Generating "wikilink")
-- [Moving the Cursor](Shortcuts_and_Hotkeys#Moving_the_Cursor "wikilink")
-- [Editing](Shortcuts_and_Hotkeys#Editing "wikilink")
-- [Navigation](Shortcuts_and_Hotkeys#Navigation "wikilink")
+- [Interacting with the Tabs](Shortcuts and Hotkeys#Interacting with the Tabs)
+- [Generating](Shortcuts and Hotkeys#Generating)
+- [Moving the Cursor](Shortcuts and Hotkeys#Moving the Cursor)
+- [Editing](Shortcuts and Hotkeys#Editing)
+- [Navigation](Shortcuts and Hotkeys#Navigation)
 
 ***
 
@@ -61,14 +61,14 @@ Features of the story library.
 
 ***
 
-#### **📃 [Context](Context "wikilink")**
+#### **📃 [Context](Context)**
 
 How text is managed and read by NovelAI and its models.
 
--   [Context Window](Context#Context_Window "wikilink")
--   [Injected Text](Context#Injected_Text "wikilink") Memory, Author's Note, etc.
--   [Context Viewer](Context#Context_Viewer "wikilink")
--   [Ephemeral Context](Context#Ephemeral_Context "wikilink")
+-   [Context Window](Context#Context Window)
+-   [Injected Text](Context#Injected Text) Memory, Author's Note, etc.
+-   [Context Viewer](Context#Context Viewer)
+-   [Ephemeral Context](Context#Ephemeral Context)
 
 #### **📖 [Lorebook](Lorebook "wikilink")**
 
@@ -76,15 +76,15 @@ Write entries for characters, places, and much more.
 
 ***
 
-#### **🪶 [Story Settings](Story_Settings "wikilink")**
+#### **🪶 [Story Settings](Story Settings "wikilink")**
 
 Choose models, modules, write injections, and more.
 
-#### **🔬 [Advanced Settings](Advanced_Settings "wikilink")**
+#### **🔬 [Advanced Settings](Advanced Settings "wikilink")**
 
 Phrase biasing, stop sequences, token bans, and more.
 
-#### **🎚️ [Generation Settings](Generation_Settings "wikilink")**
+#### **🎚️ [Generation Settings](Generation Settings "wikilink")**
 
 Temperature, Sampling and penalties.
 
