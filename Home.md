@@ -16,7 +16,7 @@ This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 
 ### **[Glossary](Glossary "wikilink")**
 
-## 🔗Useful Links & Resources {#useful_links_resources}
+## 🔗Useful Links & Resources
 
 -   [Official Website](https://novelai.net/)
 
