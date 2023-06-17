@@ -120,7 +120,8 @@ Here is an example:
 
 ```
 Type selected: Concept
-FTL Travel (Space Folding, Instantaneous)```
+FTL Travel (Space Folding, Instantaneous)
+```
 
 Press ▶ or **Ctrl/Cmd⌘+Enter** to generate. Click 🔃 to retry the last generation. You can freely edit the text, and keep generating, just like in the main text editor!
 
