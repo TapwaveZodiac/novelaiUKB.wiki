@@ -18,18 +18,18 @@ This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 
 ## 🔗Useful Links & Resources
 
--   [Official Website](https://novelai.net/)
+-   🌎[Official Website](https://novelai.net/)
 
--   [Official Discord](https://discord.gg/novelai)
--   [Official Twitter](https://twitter.com/novelaiofficial)
--   [Official Reddit](https://www.reddit.com/r/NovelAi/)
--   [Official Twitch Channel](https://www.twitch.tv/novelai)
--   [Official YouTube Channel](https://www.youtube.com/channel/UCTK_ytXlba9AmtWTTLuTlxw)
--   [Official Medium Blog](https://novelai.medium.com/)
--   [Official Patreon](https://patreon.com/novelai)
+-   🎮[Official Discord](https://discord.gg/novelai)
+-   🐦[Official Twitter](https://twitter.com/novelaiofficial)
+-   👽[Official Reddit](https://www.reddit.com/r/NovelAi/)
+-   🎥[Official Twitch Channel](https://www.twitch.tv/novelai)
+-   ▶️[Official YouTube Channel](https://www.youtube.com/channel/UCTK_ytXlba9AmtWTTLuTlxw)
+-   📰[Official Medium Blog](https://novelai.medium.com/)
+-   💲[Official Patreon](https://patreon.com/novelai)
 
--   **[Installing NovelAI on Mobile](Installing_NovelAI_on_Mobile "wikilink")**
--   **[TravellingRobot\'s Research Wiki](https://github.com/TravellingRobot/NAI_Community_Research/wiki)**
+-   **📱 [Installing NovelAI on Mobile](Installing_NovelAI_on_Mobile "wikilink")**
+-   **👩🏿‍🔬 [TravellingRobot\'s Research Wiki](https://github.com/TravellingRobot/NAI_Community_Research/wiki)**
 
 ***
 
