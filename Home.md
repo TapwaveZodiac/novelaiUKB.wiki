@@ -136,25 +136,13 @@ NovelAI before reading them.**
 
 ### **🤖 [Using Regex](Using_Regex "wikilink")**
 
--   [What is a regular expression orregex](Using_Regex#What_is_a_regular_expression_or_regex "wikilink")
--   [A Quick Start](Using_Regex#A_Quick_Start "wikilink")
--   [Regex Flags](Using_Regex#Regex_Flags "wikilink")
--   [Useful Key Conditions](Using_Regex#Useful_Key_Conditions "wikilink")
-
 ### **😺 [Pume\'s Memory Guide](https://rentry.org/memory-guide) and [Lorebook Guide](https://rentry.org/lorebook-guide)** 
 
 ### **👩‍✈️[Directing AI Generation](Directing_AI_Generation "wikilink")** (Outdated)
--   [Tags & Metadata](Directing_AI_Generation#Tags_&_Metadata "wikilink")
--   [Categories](Directing_AI_Generation#Categories "wikilink")
--   [Layering](Directing_AI_Generation#Layering "wikilink")
--   [Tag Discovery](Directing_AI_Generation#Tag_Discovery "wikilink")
--   [Seeded Prompt Generation](Directing_AI_Generation#Seeded_Prompt_Generation "wikilink")
--   [Tips](Directing_AI_Generation#Tips "wikilink")
--   [Scaffolding](Directing_AI_Generation#Scaffolding "wikilink")
 
 ***
 
-### **🖼️ [Image Generation](Image_Generation "wikilink")**
+## **🖼️ [Image Generation](Image_Generation "wikilink")**
 
 -   🍸[Prompt Mixing Guide](Prompt_Mixing_Guide "wikilink")
 
