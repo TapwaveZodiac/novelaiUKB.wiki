@@ -61,7 +61,7 @@ Features of the story library.
 
 ***
 
-#### **📃' [Context](Context "wikilink")**
+#### **📃 [Context](Context "wikilink")**
 
 How text is managed and read by NovelAI and its models.
 
