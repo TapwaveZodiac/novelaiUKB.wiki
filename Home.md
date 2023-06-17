@@ -39,11 +39,11 @@ This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 
 Interact with NovelAI more effectively.
 
-[Interacting with the Tabs](Shortcuts_and_Hotkeys#Interacting_with_the_Tabs "wikilink")
-[Generating](Shortcuts_and_Hotkeys#Generating "wikilink")
-[Moving the Cursor](Shortcuts_and_Hotkeys#Moving_the_Cursor "wikilink")
-[Editing](Shortcuts_and_Hotkeys#Editing "wikilink")
-[Navigation](Shortcuts_and_Hotkeys#Navigation "wikilink")
+- [Interacting with the Tabs](Shortcuts_and_Hotkeys#Interacting_with_the_Tabs "wikilink")
+- [Generating](Shortcuts_and_Hotkeys#Generating "wikilink")
+- [Moving the Cursor](Shortcuts_and_Hotkeys#Moving_the_Cursor "wikilink")
+- [Editing](Shortcuts_and_Hotkeys#Editing "wikilink")
+- [Navigation](Shortcuts_and_Hotkeys#Navigation "wikilink")
 
 ***
 
