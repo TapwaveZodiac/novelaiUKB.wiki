@@ -30,7 +30,7 @@ This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 
 # ❓Detailed Help
 
-### **⌨️[Shortcuts and Hotkeys](Shortcuts_and_Hotkeys)**
+### **⌨️[Shortcuts and Hotkeys](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Shortcuts-and-Hotkeys)**
 
 Interact with NovelAI more effectively.
 
