@@ -40,10 +40,10 @@ This guide offers a comprehensive beginner\'s overlook on using NovelAI.
 Interact with NovelAI more effectively.
 
 - [Interacting with the Tabs](Shortcuts_and_Hotkeys#Interacting_with_the_Tabs)
-- [Generating](Shortcuts and Hotkeys#Generating)
-- [Moving the Cursor](Shortcuts and Hotkeys#Moving the Cursor)
-- [Editing](Shortcuts and Hotkeys#Editing)
-- [Navigation](Shortcuts and Hotkeys#Navigation)
+- [Generating](Shortcuts_and_Hotkeys#Generating)
+- [Moving the Cursor](Shortcuts_and_Hotkeys#Moving_the_Cursor)
+- [Editing](Shortcuts_and_Hotkeys#Editing)
+- [Navigation](Shortcuts_and_Hotkeys#Navigation)
 
 ***
 
@@ -51,11 +51,11 @@ Interact with NovelAI more effectively.
 
 Expand your knowledge of AI concepts and elements of NovelAI.
 
-#### **🧠 [GPT](GPT "wikilink")**
+#### **🧠 [GPT](GPT)**
 
 Primer on what a GPT model is.
 
-#### **📚 [Stories](Stories "wikilink")**
+#### **📚 [Stories](Stories)**
 
 Features of the story library.
 
@@ -65,10 +65,10 @@ Features of the story library.
 
 How text is managed and read by NovelAI and its models.
 
--   [Context Window](Context#Context Window)
--   [Injected Text](Context#Injected Text) Memory, Author's Note, etc.
--   [Context Viewer](Context#Context Viewer)
--   [Ephemeral Context](Context#Ephemeral Context)
+-   [Context Window](Context#Context_Window)
+-   [Injected Text](Context#Injected_Text) Memory, Author's Note, etc.
+-   [Context Viewer](Context#Context_Viewer)
+-   [Ephemeral Context](Context#Ephemeral_Context)
 
 #### **📖 [Lorebook](Lorebook "wikilink")**
 
