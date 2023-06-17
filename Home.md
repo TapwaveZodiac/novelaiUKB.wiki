@@ -143,24 +143,22 @@ NovelAI before reading them.**
 ***
 
 ## **🖼️ [Image Generation](Image_Generation "wikilink")**
+### **🍸[Prompt Mixing Guide](Prompt_Mixing_Guide)**
 
--   🍸[Prompt Mixing Guide](Prompt_Mixing_Guide "wikilink")
+### **🗄️[Database of Interesting Image Generation Finds](Database_of_Interesting_Image_Generation_Finds)**
 
--   🗄️[Database of Interesting Image Generation Finds](Database_of_Interesting_Image_Generation_Finds "wikilink")
-
--   🎞️ [Carlyone\'s Aesthetics Gallery](https://zele.st/NovelAI/)
+### **🎞️ [Carlyone\'s Aesthetics Gallery](https://zele.st/NovelAI/)**
 
 ***
 
 ## Content Creation
 
-### **📚 [Datasetting for AI Modules](Datasetting_for_AI_Modules "wikilink")**
--   [Setting a Module Image](Datasetting_for_AI_Modules#Setting_a_Module_Image "wikilink")
+### **📚 [Datasetting for AI Modules](Datasetting_for_AI_Modules)**
 
-### **👩‍🎨[Making Custom Themes](Making_Custom_Themes "wikilink")**
+### **👩‍🎨[Making Custom Themes](Making_Custom_Themes)**
 
 ***
 
 ## Technical Details & Development
 
-### **🧑‍💻[Using the API](Using_the_API "wikilink")**
+### **🧑‍💻[Using the API](Using_the_API)**
