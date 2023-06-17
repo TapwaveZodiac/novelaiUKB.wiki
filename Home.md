@@ -234,6 +234,6 @@ NovelAI before reading them.**
 
 ***
 
-## Technical Details & Development {#technical_details_development}
+## Technical Details & Development
 
 ### **🧑‍💻[Using the API](Using_the_API "wikilink")**
