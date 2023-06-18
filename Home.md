@@ -130,7 +130,7 @@ NovelAI before reading them.**
 
 ### **🖊️[Directing the Narrative](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Directing-the-Narrative)**
 
-### **💻[Lorebook Generation Tutorial](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Lorebook+Generation-Tutorial)**
+### **💻[Lorebook Generation Tutorial](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Lorebook-Generation-Tutorial)**
 
 ### **📏[Phrase Bias Tutorial](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Phrase-Bias-Tutorial)**
 
