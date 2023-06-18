@@ -130,22 +130,22 @@ NovelAI before reading them.**
 
 ### **🖊️[Directing the Narrative](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Directing-the-Narrative)**
 
-### **💻[Lorebook Generation Tutorial](Lorebook_Generation_Tutorial "wikilink")**
+### **💻[Lorebook Generation Tutorial](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Lorebook+Generation-Tutorial)**
 
-### **📏[Phrase Bias Tutorial](Phrase_Bias_Tutorial "wikilink")**
+### **📏[Phrase Bias Tutorial](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Phrase-Bias-Tutorial)**
 
-### **🤖[Using Regex](Using_Regex "wikilink")**
+### **🤖[Using Regex](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Using-Regex)**
 
 ### **😺[Pume\'s Memory Guide](https://rentry.org/memory-guide) and [Lorebook Guide](https://rentry.org/lorebook-guide)** 
 
-### **👩‍✈️[Directing AI Generation](Directing_AI_Generation "wikilink")** (Outdated)
+### **👩‍✈️[Directing AI Generation](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Directing-AI-Generation)** (Outdated)
 
 ***
 
 ## **🖼️[Image Generation](Image_Generation "wikilink")**
-### **🍸[Prompt Mixing Guide](Prompt_Mixing_Guide)**
+### **🍸[Prompt Mixing Guide](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Prompt-Mixing-Guide)**
 
-### **🗄️[Database of Interesting Image Generation Finds](Database_of_Interesting_Image_Generation_Finds)**
+### **🗄️[Database of Interesting Image Generation Finds](Database-of-Interesting-Image-Generation-Finds)**
 
 ### **🎞️[Carlyone\'s Aesthetics Gallery](https://zele.st/NovelAI/)**
 
@@ -153,12 +153,12 @@ NovelAI before reading them.**
 
 ## Content Creation
 
-### **📚[Datasetting for AI Modules](Datasetting_for_AI_Modules)**
+### **📚[Datasetting for AI Modules](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Datasetting-for-AI-Modules)**
 
-### **👩‍🎨[Making Custom Themes](Making_Custom_Themes)**
+### **👩‍🎨[Making Custom Themes](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Making-Custom-Themes)**
 
 ***
 
 ## Technical Details & Development
 
-### **🧑‍💻[Using the API](Using_the_API)**
+### **🧑‍💻[Using the API](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Using-the-API)**
