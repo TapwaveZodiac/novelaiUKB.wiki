@@ -1,7 +1,7 @@
 written by OccultSage, with thanks to AlexeiP, Pause, Aini, and
 u/sgt_brutal
 
-***Note: Biases are **extremely strong** on Krake. You will
+***Note: Biases are **extremely strong** on Krake and Clio. You will
 need to reduce their intensity considerably to avoid soft bans or
 constant looping. It is suggested to add a 0 immediately after the
 decimal point compared to an Euterpe bias. Thus, 0.3 would become 0.03.
