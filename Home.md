@@ -142,8 +142,7 @@ NovelAI before reading them.**
 
 ***
 
-## **🖼️[Image Generation](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Image-Generation "wikilink")**
-### **🍸[Prompt Mixing Guide](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Prompt-Mixing-Guide)**
+## **🖼️[Image Generation](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Image-Generation)**
 
 ### **🗄️[Database of Interesting Image Generation Finds](Database-of-Interesting-Image-Generation-Finds)**
 
