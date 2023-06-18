@@ -124,7 +124,7 @@ NovelAI before reading them.**
 
 ## AI Writing
 
-### **👨‍🏫[Expert AI Tips](Expert_AI_Tips "wikilink")**
+### **👨‍🏫[End of Input Tips](https://github.com/TapwaveZodiac/novelaiUKB/wiki/End-of-Input-Tips)**
 
 ### **✒️[Narrative Example Tutorial](Narrative_Example_Tutorial "wikilink")** (Outdated)
 
