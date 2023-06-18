@@ -137,7 +137,7 @@ This is a good starting point. However, it's 285 tokens long, so we need
 to trim it down heavily, and also to change it to past tense to fit our
 story.
 
-https://static.miraheze.org/naidbwiki/5/5e/Step3_FirstDraft.png
+![image](https://github.com/TapwaveZodiac/novelaiUKB/assets/35267604/a4a67be0-128d-433d-8b52-fd11ab0916e4)
 
 ## Step 4: Trim and Edit. {#step_4_trim_and_edit.}
 
