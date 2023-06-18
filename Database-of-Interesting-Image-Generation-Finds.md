@@ -33,7 +33,7 @@ As opposed to "Detailed" which often damages quality by itself, this can lead to
 
 ## Magic UCs
 
-> petite, loli
+> petite,loli
 
 Severely reduced youthfulness for all. Should always be used when generating anyone adult-looking.
 
