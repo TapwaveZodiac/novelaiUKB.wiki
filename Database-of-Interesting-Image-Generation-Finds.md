@@ -23,12 +23,15 @@ Generally leads to more detailed sharp teeth that are more consistently shaped.
 Very voluminous and wild hair like you'd expect out of a lion girl's mane. Animal ears will tend to generate, so put them in UC if you don't want them.
 
 > shaped pupils
+
 Usually leads to white/light colored pupils with dense iris detail.
 
 > X-Y-Z-hair
+
 Can be used for tri-tone hair. Order is not always respected, and it generally goes from tips to roots.
 
 > Detailed Skin
+
 As opposed to "Detailed" which often damages quality by itself, this can lead to faces with greater texturing and more fancy-looking eyes. Tends to give lipstick to characters, so Lipstick can be put in UC.
 
 ## Magic UCs
