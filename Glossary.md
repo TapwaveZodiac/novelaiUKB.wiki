@@ -252,7 +252,7 @@ See [Scale](Glossary#Scale).
 *Image Generation*
 
 The total surface of your image, defined by its Width, multiplied by its
-Height. NovelAI can generate images up to 1 Megapixel in resolution
+Height. NovelAI can generate images up to ~3 Megapixels in resolution
 (1024x1024).
 
 ## Image To Image (Img2Img)
@@ -393,7 +393,7 @@ variety for characters.
 
 *Image Generation, Model*
 
-A finetune of Stable Diffusion, based on E621 images. The main focus is
+A finetune of Stable Diffusion, based on images from various sources with E621 tagging. The main focus is
 on anthropomorphic characters, but the model has a broad coverage.
 
 ## Noise
@@ -452,7 +452,7 @@ A text element that must be filled by a scenario\'s user upon import.
 
 *Generation*
 
-The Preamble is a Token - and a line break, depending on Model -
+The Preamble is a sequence of tokens
 inserted in the context window before generation. It tells the AI "this
 is the start of something new", which can help reducing the feeling of
 "being in the middle of something" and sticking to your prompt a
