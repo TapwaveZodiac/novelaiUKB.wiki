@@ -38,15 +38,19 @@ As opposed to "Detailed" which often damages quality by itself, this can lead to
 Severely reduced youthfulness for all. Should always be used when generating anyone adult-looking.
 
 > 幼児化
+
 Infantilization in Japanese. Adds maturity to the subject.
 
 > claw
+
 Gives softer angles and shape to fingers.
 
 > tears
+
 Reduces eye artifacts when using tags like `colored eyelashes, eyeliner, eyeshadow`
 
 > sanpaku
+
 Seems to break away from "NAIDiffusion style" with default quality tags. More detailed eyes.
 
 > jpeg artifacts
