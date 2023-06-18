@@ -8,6 +8,7 @@ This page serves to catalogue interesting tags for image generation, which can l
 Leads to gem-like and colorful elements. Can be combined with specific objects or facial features. Is rather strong, so it is better used with some weakening.
 
 > freckled skin
+
 Much more reliable and artifact-free freckles. Generally subtle, cheeks/shoulders.
 
 > braces + fangs / sharp teeth / razor teeth
