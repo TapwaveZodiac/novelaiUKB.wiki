@@ -126,9 +126,9 @@ NovelAI before reading them.**
 
 ### **👨‍🏫[End of Input Tips](https://github.com/TapwaveZodiac/novelaiUKB/wiki/End-of-Input-Tips)**
 
-### **✒️[Narrative Example Tutorial](Narrative_Example_Tutorial "wikilink")** (Outdated)
+### **✒️[Narrative Example Tutorial](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Narrative-Example-Tutorial)** (Outdated)
 
-### **🖊️[Directing the Narrative](Directing_the_Narrative "wikilink")**
+### **🖊️[Directing the Narrative](https://github.com/TapwaveZodiac/novelaiUKB/wiki/Directing-the-Narrative)**
 
 ### **💻[Lorebook Generation Tutorial](Lorebook_Generation_Tutorial "wikilink")**
 
